@@ -17,7 +17,16 @@ The app uses a dark theme with strong player colors:
 
 ## Architecture
 
-
+```
+┌──────────────────┐                    ┌──────────────────┐
+│   Judge Device   │  ◄──WebSocket──►   │  Player Display  │
+│                  │                    │                  │
+│  GameEngine      │                    │  SocketClient    │
+│  LocalServer     │                    │  BuzzerUI        │
+│  SQLite DB       │                    │  Countdown       │
+│  Judge Dashboard │                    │  3-Color Layout  │
+└──────────────────┘                    └──────────────────┘
+```
 
 ### Key Components
 
